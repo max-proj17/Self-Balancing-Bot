@@ -2712,7 +2712,7 @@
 	)
 	(text "MotorPower"
 		(exclude_from_sim no)
-		(at 39.878 33.528 0)
+		(at 38.608 38.1 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4522,10 +4522,9 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "06e7f082-b550-417e-8cd7-f332306a8f07")
 		(property "Reference" "MP1"
-			(at 40.005 35.56 0)
+			(at 38.862 45.466 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4533,7 +4532,7 @@
 			)
 		)
 		(property "Value" "Conn_01x02_Pin"
-			(at 40.005 38.1 0)
+			(at 38.862 47.244 0)
 			(effects
 				(font
 					(size 1.27 1.27)

@@ -1,7 +1,7 @@
 /*
  * Filename: StepperMotorControl.ino
  * Description: Arduino sketch to control a stepper motor using microstepping. Initial Test.
- * Author: Maximelio Finch
+ * Author: MF17
  * Date: 4/10/2025
  */
 

@@ -1,0 +1,10 @@
+1. The custom PCBs pressed up against the metal backplate of the stepper motor, causing a short on some pins. I 
+   wrapped the back of the motor with electrical tape to eliminate this.
+
+2. Grounding: Started design with a ground bus that I was sure didn't have ground loops. Later learned there was a 
+   ground loop I missed only after I set up the hardware. I implemented star grounding to eliminate this. 
+
+3. Vibrations from the balance bot attempting to balance shook the nuts off of the screws of the chassis. This was 
+   fixed by further tuning the controller.
+
+4. Some of the PCB's had defects, such as the encoder not working. 

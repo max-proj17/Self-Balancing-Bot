@@ -1,0 +1,16 @@
+Reference,Value,Footprint,Datasheet,Qty,Manufacturer,Mfg Number
+"C1,C3,C5,C8,C9",0.1uF,Capacitor_SMD:C_0603_1608Metric,~,5,Samsung Electro-Mechanics,CL10B104KB8NNNC
+C2,4.7uF,Capacitor_SMD:C_0603_1608Metric,~,1,Samsung Electro-Mechanics,CL10A475KA8NQNC
+"C4,C7",0.22uF,Capacitor_SMD:C_0603_1608Metric,~,2,Samsung Electro-Mechanics,CL10B224KB8NNNC
+C6,0.1uF,Capacitor_SMD:C_1210_3225Metric,~,1,Samsung Electro-Mechanics,CL32B104KBFNNNE
+C10,100uF/50V,Capacitor_SMD:CP_Elec_8x10.5,~,1,Nichicon,UWT1H101MNL1GS
+"DP1,MP1",Conn_01x02_Pin,Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical,~,2,JST,B2B-PH-K-S(LF)(SN)
+IC1,AS5600-ASOT,AS5600-ASOT:SOIC127P600X175-8N,,1,ams OSRAM,AS5600-ASOT
+J1,Conn_01x08_Pin,Connector_JST:JST_PH_B8B-PH-K_1x08_P2.00mm_Vertical,~,1,JST,B8B-PH-K-S(LF)(SN)
+MC1,Conn_01x04_Pin,Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical,~,1,JST,B4B-PH-K-S(LF)(SN)
+"R1,R7",100k,Resistor_SMD:R_0603_1608Metric,~,2,Yageo,RC0603FR-07100KL
+R3,10k,Resistor_SMD:R_0603_1608Metric,~,1,Yageo,RC0603FR-0710KL
+"R4,R5",0.05Ω,Resistor_SMD:R_2512_6332Metric,kicad-embed://wsl (1).pdf,2,Vishay Dale,WSL2512R0500FEA
+R6,33k,Resistor_SMD:R_0603_1608Metric,~,1,Yageo,RC0603FR-0733KL
+RV1,10k,Potentiometer_SMD:Potentiometer_Bourns_3269W_Vertical,~,1,Bourns,3269W-1-103LF
+U1,A4988SETTR-T,A4988SETTR-T:QFN50P500X500X90-29N,,1,Allegro MicroSystems,A4988SETTR-T

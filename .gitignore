@@ -52,11 +52,15 @@ Self-Balancing-Bot-Pid/Simulation/**/*.csv
 Self-Balancing-Bot-Pid/Simulation/**/*.bag
 Self-Balancing-Bot-Pid/Simulation/**/*.bag.*
 
+# 3D References
+Self-Balancing-Bot-Pid/References/
+
 # KiCad
 *-backups/
 fp-info-cache
 *.kicad_prl
 *.lck
-#auto_saved_files#
+\#auto_saved_files\#
 *-autosave.*
 _autosave-*
+.history/
